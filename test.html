@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Affiche Vente de Cougnous</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Baloo+2&display=swap');
+
+  body {
+    margin: 0;
+    padding: 2cm;
+    background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+    font-family: 'Baloo 2', cursive;
+    color: #5b2c06;
+    box-sizing: border-box;
+    height: 23cm; /* A4 height */
+    width: 30cm; /* A4 width */
+  }
+
+  .container {
+    background: rgba(255, 248, 230, 0.85);
+    padding: 2rem 3rem;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  h1 {
+    font-size: 3.5rem;
+    text-align: center;
+    margin-bottom: 0.5rem;
+    text-shadow: 1px 1px 3px #c25c00;
+  }
+
+  h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    text-align: center;
+    font-weight: 600;
+  }
+
+  .weights {
+    font-weight: 600;
+    margin-bottom: 1rem;
+    text-align: center;
+    font-size: 1.3rem;
+  }
+
+  .prices {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    font-size: 1.25rem;
+  }
+
+  .price-group {
+    background: #f9d1a5;
+    border-radius: 12px;
+    padding: 1rem 2rem;
+    margin: 0.5rem;
+    box-shadow: 0 4px 10px rgba(194,92,0,0.2);
+    min-width: 220px;
+  }
+
+  .price-group h3 {
+    margin-top: 0;
+    margin-bottom: 0.8rem;
+    font-size: 1.5rem;
+    border-bottom: 2px solid #c25c00;
+    padding-bottom: 0.3rem;
+  }
+
+  .price-item {
+    margin: 0.3rem 0;
+  }
+
+  .footer {
+    text-align: center;
+    font-weight: 600;
+    font-size: 1.3rem;
+    margin-top: 2rem;
+    border-top: 2px dashed #c25c00;
+    padding-top: 1rem;
+  }
+
+  .footer small {
+    display: block;
+    margin-top: 0.3rem;
+    font-weight: normal;
+    font-size: 1rem;
+    color: #7f4a00;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>VENTE DE COUGNOUS</h1>
+      <h2>(fait maison)</h2>
+      <p class="weights">
+        Petit modèle : environ 330 grammes<br />
+        Grand modèle : environ 650 grammes
+      </p>
+    </header>
+
+    <section class="prices">
+      <div class="price-group">
+        <h3>Petit modèle</h3>
+        <p class="price-item">« nature » : 3,5 €</p>
+        <p class="price-item">« sucre » : 3,5 €</p>
+        <p class="price-item">« sucre et raisins » : 3,5 €</p>
+        <p class="price-item">« chocolat » : 4 €</p>
+      </div>
+
+      <div class="price-group">
+        <h3>Grand modèle</h3>
+        <p class="price-item">« nature » : 7 €</p>
+        <p class="price-item">« sucre » : 7 €</p>
+        <p class="price-item">« sucre et raisins » : 7 €</p>
+        <p class="price-item">« chocolat » : 8 €</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      Uniquement sur commande, à partir du lundi 29 septembre 2025.<br />
+      GSM : 0496/76.29.98 (Sandra)

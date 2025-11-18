@@ -1,0 +1,8 @@
+#container {
+    align-items: center;
+}
+
+#window-game {
+    display: flex;
+    justify-content: center;
+}
